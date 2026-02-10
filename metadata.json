@@ -1,0 +1,8 @@
+
+{
+  "name": "Canon R-Series Visual Shooting Coach",
+  "description": "Professional photography coaching for iPhone and Canon users. Upload photos to get instant, actionable feedback on composition, lighting, and lens selection from an AI-powered visual mentor.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
